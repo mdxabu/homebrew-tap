@@ -5,21 +5,21 @@
 class Genp < Formula
   desc "A command-line tool for generating passwords and storing them in E2EE (End-to-End Encrypted) mode"
   homepage "https://github.com/mdxabu/genp"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mdxabu/genp/releases/download/v0.1.0/genp_0.1.0_darwin_amd64.tar.gz"
-      sha256 "b05e993fc1774655763e39302b6d216d699709ae9337a46d1eff6fd6cb60c5c5"
+      url "https://github.com/mdxabu/genp/releases/download/v0.1.1/genp_0.1.1_darwin_amd64.tar.gz"
+      sha256 "9d922a970f031483da73c2f71feeceff6efd255f6fe3f546c93e03b64368ccce"
 
       def install
         bin.install "genp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mdxabu/genp/releases/download/v0.1.0/genp_0.1.0_darwin_arm64.tar.gz"
-      sha256 "9bfd7859adf5048d1b972cd3988b0d3c815ecc60fcd52b96c9d1768bfb5df0b7"
+      url "https://github.com/mdxabu/genp/releases/download/v0.1.1/genp_0.1.1_darwin_arm64.tar.gz"
+      sha256 "dd28ac8158924882e25f65c7d3205a6275f9c87663cbf9c45fd7d9d405790247"
 
       def install
         bin.install "genp"
@@ -29,15 +29,15 @@ class Genp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mdxabu/genp/releases/download/v0.1.0/genp_0.1.0_linux_amd64.tar.gz"
-      sha256 "45c6be2c94615a86a2cdf19e596a5722b23e09582975d9cf70751f075028e2cd"
+      url "https://github.com/mdxabu/genp/releases/download/v0.1.1/genp_0.1.1_linux_amd64.tar.gz"
+      sha256 "eeec24fd21ec15b0ee882115034cb644ce04f5fbe332388f2c98f6b2b612893c"
       def install
         bin.install "genp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mdxabu/genp/releases/download/v0.1.0/genp_0.1.0_linux_arm64.tar.gz"
-      sha256 "644097d66d16c2bf59313dab3993c9b5b0455196415deb577ba64bbef54755ca"
+      url "https://github.com/mdxabu/genp/releases/download/v0.1.1/genp_0.1.1_linux_arm64.tar.gz"
+      sha256 "ac953dfde1148b7da68365cd88143ecae3cf5e9764ca9bbd3b6728fb6a1af72f"
       def install
         bin.install "genp"
       end
